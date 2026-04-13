@@ -1,29 +1,20 @@
-# mako
+# 🎮 Doll dressup game
 
-## Project setup
-```
+This repository contains an old personal project originally created in 2019.  
+It was later migrated from Vue CLI to **Vite + Vue 3**.
+
+It is kept mainly as an archive, not actively maintained.
+
+Online here : https://ranjinie-souria.github.io/JSGame/
+
+## 🧠 Tech Stack
+
+- Vue
+- HTML / CSS
+
+## 🚀 Run Locally
+
+```bash
 npm install
+npm run dev
 ```
-
-### Compiles and hot-reloads for development
-```
-npm run serve
-```
-
-### Compiles and minifies for production
-```
-npm run build
-```
-
-### Run your tests
-```
-npm run test
-```
-
-### Lints and fixes files
-```
-npm run lint
-```
-
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
